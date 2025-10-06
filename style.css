@@ -1,0 +1,21 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.table {
+  font-size: 14px;
+}
+
+.dataTables_wrapper .top {
+  margin-bottom: 10px;
+}
+
+.dataTables_wrapper .bottom {
+  margin-top: 10px;
+}
+
+tfoot input {
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 13px;
+}

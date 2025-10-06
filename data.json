@@ -1,0 +1,7 @@
+{
+  "data": [
+    { "name": "Juan Dela Cruz", "age": 25, "country": "Philippines", "gender": "Male", "nationality": "Filipino", "email": "juan@example.com" },
+    { "name": "Maria Santos", "age": 28, "country": "Philippines", "gender": "Female", "nationality": "Filipino", "email": "maria@example.com" }
+    // ...add until 100 entries
+  ]
+}
